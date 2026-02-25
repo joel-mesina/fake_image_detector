@@ -1,0 +1,5 @@
+path,label
+datasets/train/real/real1.jpg,0
+datasets/train/real/real2.jpg,0
+datasets/train/fake/fake1.jpg,1
+datasets/train/fake/fake2.jpg,1
